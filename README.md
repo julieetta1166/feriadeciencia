@@ -31,7 +31,7 @@ pyplot: Módulo principal para generar gráficos.
 figure, subplots(): Configuración de gráficos y figuras.
 
 Tipos de gráficos comunes:
--Línea: plt.plot()
+-.Línea: plt.plot()
 -Barras: plt.bar()
 -Dispersión: plt.scatter()
 -Histograma: plt.hist()
